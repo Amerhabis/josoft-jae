@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "josoft-jae"
+version = "1.0.0"
+description = "Josoft Agentic Engineering: contract-first, human-governed engineering workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Josoft"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
+[project.scripts]
+jae = "jae_cli.main:main"
+
+[tool.setuptools]
+packages = ["jae_cli", "jae_assets"]
+package-dir = {jae_assets = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+jae_assets = ["core/*.md", "core/agents/*.md", "core/templates/*.md", "core/templates/*.json", "profiles/*.md", "adapters/codex/*.tmpl", "adapters/antigravity/rules/*.md", "adapters/antigravity/workflows/*.md"]

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "framework": "JAE",
+  "project_name": "{{PROJECT_NAME}}",
+  "created_at": "{{DATE}}",
+  "active_branch": "{{BRANCH}}",
+  "current_phase": 1,
+  "audit": {
+    "status": "pending",
+    "evidence": []
+  },
+  "contracts": {
+    "status": "draft",
+    "revision": "",
+    "evidence": []
+  },
+  "gates": {
+    "architecture": {
+      "status": "pending",
+      "approved_by": "",
+      "approved_at": "",
+      "evidence": "",
+      "revision": ""
+    },
+    "merge": {
+      "status": "pending",
+      "approved_by": "",
+      "approved_at": "",
+      "evidence": "",
+      "revision": ""
+    }
+  },
+  "planning_note": "المهام الأولية للتخطيط فقط؛ يجب تحديد المسارات الحصرية ومراجع العقود ومعايير القبول قبل التجميد. لا تعني القيم الفارغة وجود موافقة أو اكتمال عمل.",
+  "waves": [
+    {
+      "id": "A",
+      "title": "الأساس وقاعدة البيانات والأنواع المشتركة",
+      "depends_on": [],
+      "verification": {
+        "status": "pending",
+        "checks": {
+          "typecheck": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "lint_format": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "tests": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "production_build": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "e2e_linkage": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          }
+        }
+      },
+      "tasks": [
+        {
+          "id": "A-001",
+          "title": "الأساس وقاعدة البيانات والأنواع المشتركة",
+          "agent": "03-db-backend-lead",
+          "status": "pending",
+          "owned_paths": [],
+          "contract_refs": [],
+          "acceptance_criteria": [
+            "تحديد نطاق فعلي موثق في RFC والعقود قبل بدء التنفيذ",
+            "إرفاق أدلة تحقق قابلة لإعادة الإنتاج قبل إغلاق المهمة"
+          ],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "الخدمات وواجهات API وضوابط الوصول",
+      "depends_on": [
+        "A"
+      ],
+      "verification": {
+        "status": "pending",
+        "checks": {
+          "typecheck": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "lint_format": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "tests": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "production_build": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "e2e_linkage": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          }
+        }
+      },
+      "tasks": [
+        {
+          "id": "B-001",
+          "title": "الخدمات وواجهات API وضوابط الوصول",
+          "agent": "03-db-backend-lead",
+          "status": "pending",
+          "owned_paths": [],
+          "contract_refs": [],
+          "acceptance_criteria": [
+            "تحديد نطاق فعلي موثق في RFC والعقود قبل بدء التنفيذ",
+            "إرفاق أدلة تحقق قابلة لإعادة الإنتاج قبل إغلاق المهمة"
+          ],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "الواجهة وربط العملاء بالعقود",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "verification": {
+        "status": "pending",
+        "checks": {
+          "typecheck": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "lint_format": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "tests": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "production_build": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "e2e_linkage": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          }
+        }
+      },
+      "tasks": [
+        {
+          "id": "C-001",
+          "title": "الواجهة وربط العملاء بالعقود",
+          "agent": "04-frontend-ui-lead",
+          "status": "pending",
+          "owned_paths": [],
+          "contract_refs": [],
+          "acceptance_criteria": [
+            "تحديد نطاق فعلي موثق في RFC والعقود قبل بدء التنفيذ",
+            "إرفاق أدلة تحقق قابلة لإعادة الإنتاج قبل إغلاق المهمة"
+          ],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "البنية التحتية والتنظيف المعتمد والوثائق",
+      "depends_on": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verification": {
+        "status": "pending",
+        "checks": {
+          "typecheck": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "lint_format": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "tests": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "production_build": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          },
+          "e2e_linkage": {
+            "status": "pending",
+            "command": "",
+            "evidence": ""
+          }
+        }
+      },
+      "tasks": [
+        {
+          "id": "D-001",
+          "title": "البنية التحتية والتنظيف المعتمد والوثائق",
+          "agent": "06-devops-integration",
+          "status": "pending",
+          "owned_paths": [],
+          "contract_refs": [],
+          "acceptance_criteria": [
+            "تحديد نطاق فعلي موثق في RFC والعقود قبل بدء التنفيذ",
+            "إرفاق أدلة تحقق قابلة لإعادة الإنتاج قبل إغلاق المهمة"
+          ],
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}
