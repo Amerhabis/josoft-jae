@@ -11,13 +11,14 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Josoft"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
 [project.urls]
 Homepage = "https://github.com/Amerhabis/josoft-jae"
 Repository = "https://github.com/Amerhabis/josoft-jae"
 Issues = "https://github.com/Amerhabis/josoft-jae/issues"
 Changelog = "https://github.com/Amerhabis/josoft-jae/blob/main/CHANGELOG.md"
-dependencies = []
-classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
 
 [project.scripts]
 jae = "jae_cli.main:main"
