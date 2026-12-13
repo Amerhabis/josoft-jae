@@ -4,7 +4,6 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-
 **Contract-first engineering. Six accountable roles. Two human approval gates.**
 
 JAE is an open-source engineering framework that installs an auditable operating model into an existing repository. It connects discovery, architectural decisions, contracts, scoped implementation and independent verification through a shared blackboard. Its Python 3.10+ CLI has **zero third-party runtime dependencies**.
