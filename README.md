@@ -1,5 +1,11 @@
 # JAE — Josoft Agentic Engineering
 
+[![CI](https://github.com/Amerhabis/josoft-jae/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Amerhabis/josoft-jae/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/josoft-jae)](https://pypi.org/project/josoft-jae/)
+[![Python](https://img.shields.io/pypi/pyversions/josoft-jae)](https://pypi.org/project/josoft-jae/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 **Contract-first engineering. Six accountable roles. Two human approval gates.**
 
 JAE is an open-source engineering framework that installs an auditable operating model into an existing repository. It connects discovery, architectural decisions, contracts, scoped implementation and independent verification through a shared blackboard. Its Python 3.10+ CLI has **zero third-party runtime dependencies**.
@@ -174,4 +180,4 @@ python -m pip wheel . --no-deps --wheel-dir dist
 
 Tests use temporary Git repositories and never require a live Codex session, real credentials or a production service. For a manual smoke run, initialize a disposable Git repository, then run `init`, `doctor`, `status`, `update` and `session --agent 01 --phase 1 --run print` against it. Confirm both adapters and board files exist before removing the disposable directory.
 
-Read [architecture](docs/ARCHITECTURE.md), [contributing](docs/CONTRIBUTING.md) and [release notes](CHANGELOG.md). MIT licensed, Copyright 2026 Josoft.
+Read [architecture](docs/ARCHITECTURE.md), [contributing](docs/CONTRIBUTING.md), [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md) and [release notes](CHANGELOG.md). See [GitHub Issues](https://github.com/Amerhabis/josoft-jae/issues) for bugs and proposals. MIT licensed, Copyright 2026 Josoft.
