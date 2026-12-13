@@ -1,8 +1,7 @@
 # JAE — Josoft Agentic Engineering
 
 [![CI](https://github.com/Amerhabis/josoft-jae/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Amerhabis/josoft-jae/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/josoft-jae)](https://pypi.org/project/josoft-jae/)
-[![Python](https://img.shields.io/pypi/pyversions/josoft-jae)](https://pypi.org/project/josoft-jae/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 
