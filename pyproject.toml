@@ -6,12 +6,19 @@ build-backend = "setuptools.build_meta"
 name = "josoft-jae"
 version = "1.0.0"
 description = "Josoft Agentic Engineering: contract-first, human-governed engineering workflows"
+keywords = ["agentic-engineering", "ai-agents", "software-engineering", "codex", "antigravity", "workflow", "human-in-the-loop"]
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Josoft"}]
 dependencies = []
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://github.com/Amerhabis/josoft-jae"
+Repository = "https://github.com/Amerhabis/josoft-jae"
+Issues = "https://github.com/Amerhabis/josoft-jae/issues"
+Changelog = "https://github.com/Amerhabis/josoft-jae/blob/main/CHANGELOG.md"
 
 [project.scripts]
 jae = "jae_cli.main:main"
